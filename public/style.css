@@ -1,0 +1,128 @@
+/* Captcha container */
+#minigame-hub {
+  max-width: 600px;
+  width: 90vw;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+/* Header styling */
+.captcha-header {
+  background: #4a90e2;
+  color: white;
+  padding: 30px;
+  text-align: left;
+}
+
+.prompt-text h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0;
+  margin-bottom: 10px;
+}
+
+.prompt-text h1 {
+  font-size: 34px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.sub-text {
+  font-size: 16px;
+  margin: 10px 0 0;
+  opacity: 0.8;
+}
+
+/* Grid container */
+#minigame-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 2px;
+  padding: 2px;
+  background: #f1f1f1;
+  min-height: 240px;
+}
+
+/* Tiles */
+.minigame-tile {
+  aspect-ratio: 1;
+  border: none;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+/* Selected tile highlight */
+.minigame-tile.selected::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid white;
+  background: rgba(26, 115, 232, 0.4);
+}
+
+/* Control bar */
+.control-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border-top: 1px solid #e8e8e8;
+}
+
+.control-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.control-icon {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 0.2s;
+}
+
+.control-icon:hover {
+  opacity: 0.85;
+}
+
+.control-icon img {
+  width: 28px;
+  height: 28px;
+}
+
+#skip-button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#skip-button:hover {
+  background: #357ABD;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+

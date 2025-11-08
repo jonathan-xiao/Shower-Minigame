@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini-Game Hub</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Mini-game container -->
+  <div id="minigame-hub">
+    <div class="captcha-header">
+      <div class="prompt-text">
+        <h2>Select all squares with</h2>
+        <h1>Shampoo bottles</h1>
+      </div>
+      <p class="sub-text">If there are none, click skip</p>
+    </div>
+    
+    <div id="minigame-grid"></div>
+    
+    <div class="control-bar">
+      <div class="control-icons">
+        <button class="control-icon refresh"><img src="https://www.gstatic.com/recaptcha/api2/refresh_black.png" alt="Refresh"></button>
+        <button class="control-icon audio"><img src="https://www.gstatic.com/recaptcha/api2/audio_black.png" alt="Audio"></button>
+        <button class="control-icon info"><img src="https://www.gstatic.com/recaptcha/api2/info_black.png" alt="Info"></button>
+      </div>
+      <button id="skip-button">SKIP</button>
+    </div>
+  </div>
+
+  <script src="/mini-game.js"></script>
+</body>
+</html>
